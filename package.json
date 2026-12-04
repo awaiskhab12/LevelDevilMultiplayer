@@ -1,0 +1,22 @@
+{
+  "name": "fabledevil",
+  "version": "2.0.0",
+  "description": "FableDevil \u2014 a clean little browser rage-platformer with 30 levels, dark/light themes, and obvious ragebait.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leonxlnx/level-devil.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Leonxlnx/level-devil/issues"
+  },
+  "homepage": "https://github.com/Leonxlnx/level-devil#readme",
+  "dependencies": {}
+}
